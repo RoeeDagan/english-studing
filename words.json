@@ -1,0 +1,302 @@
+[
+  {
+    "word": "improve",
+    "meaning": "לשפר",
+    "example": "We need to improve the design before the next test.",
+    "exampleHe": "אנחנו צריכים לשפר את התכנון לפני הבדיקה הבאה."
+  },
+  {
+    "word": "reliable",
+    "meaning": "אמין",
+    "example": "This method is reliable and easy to use.",
+    "exampleHe": "השיטה הזאת אמינה וקלה לשימוש."
+  },
+  {
+    "word": "require",
+    "meaning": "לדרוש / להצריך",
+    "example": "The new feature requires more testing.",
+    "exampleHe": "הפיצ'ר החדש מצריך בדיקות נוספות."
+  },
+  {
+    "word": "although",
+    "meaning": "למרות ש־",
+    "example": "Although the task was difficult, we finished it on time.",
+    "exampleHe": "למרות שהמשימה הייתה קשה, סיימנו אותה בזמן."
+  },
+  {
+    "word": "avoid",
+    "meaning": "להימנע",
+    "example": "Try to avoid making the same mistake twice.",
+    "exampleHe": "נסה להימנע מלעשות את אותה טעות פעמיים."
+  },
+  {
+    "word": "accurate",
+    "meaning": "מדויק",
+    "example": "We need accurate measurements for this project.",
+    "exampleHe": "אנחנו צריכים מדידות מדויקות לפרויקט הזה."
+  },
+  {
+    "word": "eventually",
+    "meaning": "בסופו של דבר",
+    "example": "Eventually, we found the source of the problem.",
+    "exampleHe": "בסופו של דבר מצאנו את מקור הבעיה."
+  },
+  {
+    "word": "instead",
+    "meaning": "במקום זאת",
+    "example": "The first solution did not work, so we tried another one instead.",
+    "exampleHe": "הפתרון הראשון לא עבד, ולכן ניסינו פתרון אחר במקום זאת."
+  },
+  {
+    "word": "available",
+    "meaning": "זמין",
+    "example": "Is this option available in the latest version?",
+    "exampleHe": "האם האפשרות הזאת זמינה בגרסה האחרונה?"
+  },
+  {
+    "word": "likely",
+    "meaning": "סביר / כנראה",
+    "example": "The issue is likely related to the configuration.",
+    "exampleHe": "סביר שהבעיה קשורה להגדרות."
+  },
+  {
+    "word": "maintain",
+    "meaning": "לשמר / לתחזק",
+    "example": "It is important to maintain the original settings.",
+    "exampleHe": "חשוב לשמר את ההגדרות המקוריות."
+  },
+  {
+    "word": "achieve",
+    "meaning": "להשיג",
+    "example": "We can achieve better results with a simpler design.",
+    "exampleHe": "נוכל להשיג תוצאות טובות יותר עם תכנון פשוט יותר."
+  },
+  {
+    "word": "consider",
+    "meaning": "לשקול",
+    "example": "We should consider another approach.",
+    "exampleHe": "אנחנו צריכים לשקול גישה אחרת."
+  },
+  {
+    "word": "depend",
+    "meaning": "להיות תלוי",
+    "example": "The result depends on the input data.",
+    "exampleHe": "התוצאה תלויה בנתוני הקלט."
+  },
+  {
+    "word": "ensure",
+    "meaning": "לוודא / להבטיח",
+    "example": "Please ensure that all connections are secure.",
+    "exampleHe": "אנא ודא שכל החיבורים מאובטחים."
+  },
+  {
+    "word": "specific",
+    "meaning": "מסוים / ספציפי",
+    "example": "I am looking for a specific feature.",
+    "exampleHe": "אני מחפש תכונה מסוימת."
+  },
+  {
+    "word": "approach",
+    "meaning": "גישה / דרך פעולה",
+    "example": "This approach is easier to implement.",
+    "exampleHe": "קל יותר לממש את הגישה הזאת."
+  },
+  {
+    "word": "issue",
+    "meaning": "בעיה / סוגיה",
+    "example": "We found an issue during the test.",
+    "exampleHe": "מצאנו בעיה במהלך הבדיקה."
+  },
+  {
+    "word": "solution",
+    "meaning": "פתרון",
+    "example": "The solution was simpler than we expected.",
+    "exampleHe": "הפתרון היה פשוט יותר ממה שציפינו."
+  },
+  {
+    "word": "estimate",
+    "meaning": "להעריך / הערכה",
+    "example": "Can you estimate how long it will take?",
+    "exampleHe": "אתה יכול להעריך כמה זמן זה ייקח?"
+  },
+  {
+    "word": "regardless",
+    "meaning": "בלי קשר / בכל מקרה",
+    "example": "We will continue regardless of the delay.",
+    "exampleHe": "נמשיך בלי קשר לעיכוב."
+  },
+  {
+    "word": "temporary",
+    "meaning": "זמני",
+    "example": "This is only a temporary solution.",
+    "exampleHe": "זהו רק פתרון זמני."
+  },
+  {
+    "word": "confirm",
+    "meaning": "לאשר / לוודא",
+    "example": "Can you confirm that the file was uploaded?",
+    "exampleHe": "אתה יכול לאשר שהקובץ הועלה?"
+  },
+  {
+    "word": "compare",
+    "meaning": "להשוות",
+    "example": "Let's compare the two versions.",
+    "exampleHe": "בוא נשווה בין שתי הגרסאות."
+  },
+  {
+    "word": "prevent",
+    "meaning": "למנוע",
+    "example": "This check can prevent future errors.",
+    "exampleHe": "הבדיקה הזאת יכולה למנוע שגיאות בעתיד."
+  },
+  {
+    "word": "negligible",
+    "meaning": "זניח",
+    "example": "The difference in performance was negligible.",
+    "exampleHe": "ההבדל בביצועים היה זניח."
+  },
+  {
+    "word": "quirk",
+    "meaning": "מוזרות / מאפיין חריג",
+    "example": "Every tool has its own quirks.",
+    "exampleHe": "לכל כלי יש את המוזרויות שלו."
+  },
+  {
+    "word": "stall",
+    "meaning": "להיתקע / לעצור",
+    "example": "The process may stall if the input is missing.",
+    "exampleHe": "התהליך עלול להיתקע אם הקלט חסר."
+  },
+  {
+    "word": "refactor",
+    "meaning": "לארגן מחדש קוד",
+    "example": "We need to refactor this module.",
+    "exampleHe": "אנחנו צריכים לארגן מחדש את הקוד במודול הזה."
+  },
+  {
+    "word": "backplane",
+    "meaning": "לוח חיבורים אחורי",
+    "example": "The FPGA board connects to the backplane.",
+    "exampleHe": "לוח ה-FPGA מתחבר ללוח החיבורים האחורי."
+  },
+  {
+    "word": "clarify",
+    "meaning": "להבהיר",
+    "example": "Could you clarify what you mean?",
+    "exampleHe": "תוכל להבהיר למה אתה מתכוון?"
+  },
+  {
+    "word": "roughly",
+    "meaning": "בערך",
+    "example": "The process takes roughly ten minutes.",
+    "exampleHe": "התהליך לוקח בערך עשר דקות."
+  },
+  {
+    "word": "gradually",
+    "meaning": "בהדרגה",
+    "example": "The temperature gradually increased.",
+    "exampleHe": "הטמפרטורה עלתה בהדרגה."
+  },
+  {
+    "word": "concern",
+    "meaning": "חשש / דאגה",
+    "example": "My main concern is the power consumption.",
+    "exampleHe": "החשש העיקרי שלי הוא צריכת החשמל."
+  },
+  {
+    "word": "regarding",
+    "meaning": "בנוגע ל־",
+    "example": "I have a question regarding the new design.",
+    "exampleHe": "יש לי שאלה בנוגע לתכנון החדש."
+  },
+  {
+    "word": "currently",
+    "meaning": "כעת / כרגע",
+    "example": "The device is currently offline.",
+    "exampleHe": "המכשיר כרגע לא מקוון."
+  },
+  {
+    "word": "previous",
+    "meaning": "קודם / קודם לכן",
+    "example": "The previous version had a different interface.",
+    "exampleHe": "לגרסה הקודמת היה ממשק שונה."
+  },
+  {
+    "word": "furthermore",
+    "meaning": "יתר על כן",
+    "example": "Furthermore, the new method is more accurate.",
+    "exampleHe": "יתר על כן, השיטה החדשה מדויקת יותר."
+  },
+  {
+    "word": "sufficient",
+    "meaning": "מספיק",
+    "example": "The available memory is sufficient for this task.",
+    "exampleHe": "הזיכרון הזמין מספיק למשימה הזאת."
+  },
+  {
+    "word": "occur",
+    "meaning": "להתרחש / לקרות",
+    "example": "The error may occur under specific conditions.",
+    "exampleHe": "השגיאה עלולה להתרחש בתנאים מסוימים."
+  },
+  {
+    "word": "deal with",
+    "meaning": "לטפל ב־",
+    "example": "We need to deal with this issue first.",
+    "exampleHe": "אנחנו צריכים לטפל קודם בבעיה הזאת."
+  },
+  {
+    "word": "point out",
+    "meaning": "להצביע על / לציין",
+    "example": "I would like to point out one important detail.",
+    "exampleHe": "אני רוצה לציין פרט חשוב אחד."
+  },
+  {
+    "word": "figure out",
+    "meaning": "להבין / למצוא פתרון",
+    "example": "We need to figure out why it failed.",
+    "exampleHe": "אנחנו צריכים להבין למה זה נכשל."
+  },
+  {
+    "word": "in advance",
+    "meaning": "מראש",
+    "example": "Please let me know in advance.",
+    "exampleHe": "אנא עדכן אותי מראש."
+  },
+  {
+    "word": "at least",
+    "meaning": "לפחות",
+    "example": "We need at least two more tests.",
+    "exampleHe": "אנחנו צריכים לפחות שתי בדיקות נוספות."
+  },
+  {
+    "word": "as long as",
+    "meaning": "כל עוד",
+    "example": "It should work as long as the settings are correct.",
+    "exampleHe": "זה אמור לעבוד כל עוד ההגדרות נכונות."
+  },
+  {
+    "word": "eventually",
+    "meaning": "בסופו של דבר",
+    "example": "The problem eventually disappeared.",
+    "exampleHe": "הבעיה נעלמה בסופו של דבר."
+  },
+  {
+    "word": "instead of",
+    "meaning": "במקום",
+    "example": "Use this cable instead of the old one.",
+    "exampleHe": "השתמש בכבל הזה במקום הישן."
+  },
+  {
+    "word": "nevertheless",
+    "meaning": "למרות זאת",
+    "example": "The test was difficult; nevertheless, it was successful.",
+    "exampleHe": "הבדיקה הייתה קשה; למרות זאת, היא הצליחה."
+  },
+  {
+    "word": "efficient",
+    "meaning": "יעיל",
+    "example": "This is a more efficient way to handle the data.",
+    "exampleHe": "זאת דרך יעילה יותר לטפל בנתונים."
+  }
+]
